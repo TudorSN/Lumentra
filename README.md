@@ -6,8 +6,6 @@
 
 Lumentra plugs into any computer as a class-compliant USB-MIDI device (no drivers needed) and works straight away in FL Studio, Ableton Live, Logic, Bitwig or any other DAW. Four mechanical arcade buttons trigger drum notes, and a VL53L0X Time-of-Flight laser sensor turns the distance of your hand into a continuous MIDI CC, so you can sweep a filter or any mapped effect by moving your hand over the device. A 1.44" ST7735 screen shows which pads are pressed and the current gesture value in real time.
 
-Built as the final project for the Microprocessor Architecture course (PM) at UPB FILS. Full course documentation: [project page](https://github.com/UPB-PMRust-Students/fils-project-2026-TudorSN).
-
 ---
 
 ## Features
