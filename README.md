@@ -143,5 +143,3 @@ A prebuilt `lumentra-rp2350.uf2` is included in the repository if you want to fl
 ## Author
 
 **Sandu Tudor Nicolas**, University POLITEHNICA of Bucharest, FILS
-
-Inspired by [AirMIDI: Beyond Buttons & Knobs](https://www.instructables.com/AirMIDI-Beyond-Buttons-Knobs/).
